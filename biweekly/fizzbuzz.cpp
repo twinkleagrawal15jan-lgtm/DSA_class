@@ -13,28 +13,35 @@ int main() {
    string arr[3]={"Fizz","Buzz","FizzBuzz"};
     for(int i=1;i<=n;i++)
     {
-        
-    
- 
-    if(i%3==0 && i%5==0)
-      cout<<arr[2]<<endl;
-      
-     else if(i%3==0)
-    cout<<arr[0]<<endl;
-    
-    
- else if(i%5==0)
-    cout<<arr[1]<<endl;
-    
+
+    if(i%3==0 && i%5==0) cout<<arr[2]<<endl;  
+    else if(i%3==0) cout<<arr[0]<<endl;
+    else if(i%5==0)   cout<<arr[1]<<endl;
     else cout<<i<<endl;
-    
-    
+
     }
-  
- 
     return 0;
 }
 
+//   or
+
+
+#include <iostream>
+using namespace std; 
+
+int main()
+ {
+   int n;
+    cin>>n;
+    for(int i=1;i<=n;i++)
+        {
+             if(i%3==0&&i%5==0) cout<<"FizzBuzz\n";
+             else if(i%3==0) cout<<"Fizz\n";
+             else if(i%5==0) cout<<"Buzz\n";
+             else cout<<i<<endl;
+        }
+    return 0;
+}
 
 
 // Sample Input 1
